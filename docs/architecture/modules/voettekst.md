@@ -204,7 +204,7 @@ voorvoegsel `brand-site-voet-`.
 
 ## De credit
 
-> Gemaakt door Kelvin Aarssen
+> Gemaakt door KA Development
 
 Klein, gedempt, geen link, rechts in de onderste balk. **Hardgecodeerd in
 `SiteFooter.vue`** en niet in `config/` of in `footer_settings`: een
@@ -213,8 +213,8 @@ allebei maken er iets van dat uitgezet kan worden -- en dan is het geen
 credit meer.
 
 **Let op de naamsverwarring.** `page.props.eigenaar` bevat _Erik_ Aarssen,
-de eigenaar van deze site. _Kelvin_ Aarssen heeft hem gebouwd. Dat scheelt
-één letter en het is niet dezelfde persoon; die prop mag hier dus niet
+de eigenaar van deze site. De site is gebouwd door KA Development
+(_Kelvin_ Aarssen). Dat is niet dezelfde persoon; die prop mag hier dus niet
 worden gebruikt. Alleen het label "Gemaakt door" gaat door `$t()` -- een
 naam vertaal je niet.
 

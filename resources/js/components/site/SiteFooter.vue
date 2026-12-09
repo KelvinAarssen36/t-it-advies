@@ -464,15 +464,15 @@ onBeforeUnmount(() => opruimers.forEach((opruimen) => opruimen()));
                     meer.
 
                     De naam komt níet uit `page.props.eigenaar`. Die bevat
-                    Erik Aarssen, de eigenaar van deze site. Kelvin Aarssen
-                    heeft hem gebouwd. Dat scheelt één letter en het is
-                    niet dezelfde persoon.
+                    Erik Aarssen, de eigenaar van deze site. De site is
+                    gebouwd door KA Development (Kelvin Aarssen); dat is
+                    niet dezelfde persoon als de eigenaar.
 
                     Alleen het label gaat door `$t()`: een naam vertaal je
                     niet.
                 -->
                 <p class="brand-site-voet-credit">
-                    {{ $t('Gemaakt door') }} Kelvin Aarssen
+                    {{ $t('Gemaakt door') }} KA Development
                 </p>
             </div>
         </div>
